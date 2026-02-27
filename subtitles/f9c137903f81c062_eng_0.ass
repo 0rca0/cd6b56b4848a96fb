@@ -1,0 +1,359 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.02,0:00:03.05,Default,,0,0,0,,WHOO-HOO-HOO!
+Dialogue: 0,0:00:04.01,0:00:06.01,Default,,0,0,0,,YEAH! WHOO-HOO!
+Dialogue: 0,0:00:06.02,0:00:07.02,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:00:07.02,0:00:09.04,Default,,0,0,0,,WHOA-OA! WHOO-HOO!
+Dialogue: 0,0:00:10.02,0:00:11.02,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:00:11.02,0:00:12.04,Default,,0,0,0,,YEAH! WHOO!
+Dialogue: 0,0:00:12.04,0:00:14.03,Default,,0,0,0,,THAT WAS SO COOL!
+Dialogue: 0,0:00:14.03,0:00:19.01,Default,,0,0,0,,LET'S TRY THE BIGGER\NHILL THIS TIME.
+Dialogue: 0,0:00:19.02,0:00:22.02,Default,,0,0,0,,I THINK SITTING ON THAT\NICE GAVE YOU BRAIN FREEZE.
+Dialogue: 0,0:00:22.02,0:00:25.02,Default,,0,0,0,,IT'S GONNA TAKE YOU FOREVER\NTO CARRY THAT BLOCK UP THERE.
+Dialogue: 0,0:00:25.02,0:00:29.02,Default,,0,0,0,,DON'T YOU EVER GET TIRED\NOF BEING WRONG?
+Dialogue: 0,0:00:29.02,0:00:31.02,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:00:38.04,0:00:42.02,Default,,0,0,0,,PRESENTING XLR8 ON ICE!
+Dialogue: 0,0:00:45.02,0:00:47.02,Default,,0,0,0,,COMING THROUGH!
+Dialogue: 0,0:00:52.02,0:00:53.04,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:00:55.01,0:00:56.02,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:00:56.02,0:00:57.04,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:00:57.04,0:00:59.03,Default,,0,0,0,,UGH!
+Dialogue: 0,0:01:03.03,0:01:08.02,Default,,0,0,0,,MOMMY, WHY DID THAT WEIRD\NTHING WITH A TAIL WET HIMSELF?
+Dialogue: 0,0:01:08.03,0:01:10.02,Default,,0,0,0,,AW.
+Dialogue: 0,0:01:19.02,0:01:22.03,Default,,0,0,0,,♪ IT STARTED WHEN AN ALIEN\NDEVICE DID WHAT IT DID ♪
+Dialogue: 0,0:01:22.03,0:01:26.02,Default,,0,0,0,,♪ AND STUCK ITSELF UPON HIS\NWRIST WITH SECRETS THAT IT HID ♪
+Dialogue: 0,0:01:26.02,0:01:27.04,Default,,0,0,0,,♪ NOW HE'S GOT SUPERPOWERS ♪
+Dialogue: 0,0:01:27.04,0:01:29.03,Default,,0,0,0,,♪ HE'S NO ORDINARY KID ♪
+Dialogue: 0,0:01:29.02,0:01:31.01,Default,,0,0,0,,♪ HE'S BEN 10 ♪
+Dialogue: 0,0:01:31.04,0:01:33.02,Default,,0,0,0,,♪ BEN 10 ♪
+Dialogue: 0,0:01:33.02,0:01:36.03,Default,,0,0,0,,♪ SO, IF YOU SEE HIM, YOU\NMIGHT BE IN FOR A BIG SURPRISE ♪
+Dialogue: 0,0:01:36.03,0:01:40.02,Default,,0,0,0,,♪ HE'LL TURN INTO AN ALIEN\NBEFORE YOUR VERY EYES ♪
+Dialogue: 0,0:01:40.02,0:01:42.02,Default,,0,0,0,,♪ HE'S SLIMY, CREEPY,\NFAST, AND STRONG ♪
+Dialogue: 0,0:01:42.02,0:01:43.02,Default,,0,0,0,,♪ HE'S EVERY SHAPE AND SIZE ♪
+Dialogue: 0,0:01:43.02,0:01:45.02,Default,,0,0,0,,♪ HE'S BEN 10 ♪
+Dialogue: 0,0:01:45.03,0:01:46.04,Default,,0,0,0,,♪ BEN 10 ♪
+Dialogue: 0,0:01:46.04,0:01:50.03,Default,,0,0,0,,♪ ARMED WITH POWERS,\NHE'S ON THE CASE ♪
+Dialogue: 0,0:01:50.04,0:01:54.02,Default,,0,0,0,,♪ FIGHTING OFF EVIL\NFROM EARTH OR SPACE ♪
+Dialogue: 0,0:01:54.02,0:01:57.04,Default,,0,0,0,,♪ HE'LL NEVER STOP TILL\NHE MAKES THEM PAY ♪
+Dialogue: 0,0:01:57.04,0:02:00.04,Default,,0,0,0,,♪ 'CAUSE HE'S THE BADDEST\NKID TO EVER SAVE THE DAY ♪
+Dialogue: 0,0:02:01.01,0:02:02.03,Default,,0,0,0,,♪ BEN 10 ♪
+Dialogue: 0,0:02:06.03,0:02:09.01,Default,,0,0,0,,♪ BEN 10 ♪
+Dialogue: 0,0:02:20.04,0:02:22.03,Default,,0,0,0,,UH, HELLO.
+Dialogue: 0,0:02:22.03,0:02:24.04,Default,,0,0,0,,WHAT DO YOU THINK\NYOU'RE DOING?
+Dialogue: 0,0:02:24.04,0:02:26.03,Default,,0,0,0,,HMM, IS THIS SOME KIND?
+Dialogue: 0,0:02:26.03,0:02:27.04,Default,,0,0,0,,OF TRICK QUESTION?
+Dialogue: 0,0:02:27.04,0:02:31.02,Default,,0,0,0,,I'M GONNA GO ONLINE AND CHECK\NOUT THE NEW "SUMO SLAMMER" BLOG.
+Dialogue: 0,0:02:31.02,0:02:33.02,Default,,0,0,0,,NOT WITHOUT\NASKING ME FIRST.
+Dialogue: 0,0:02:33.02,0:02:36.02,Default,,0,0,0,,THAT'S MY\NBRAND-NEW XT-9000.
+Dialogue: 0,0:02:36.03,0:02:37.05,Default,,0,0,0,,OKAY.
+Dialogue: 0,0:02:37.04,0:02:39.04,Default,,0,0,0,,MAY I PLEASE USE\NYOUR COMPUTER?
+Dialogue: 0,0:02:40.01,0:02:41.02,Default,,0,0,0,,NO WAY!
+Dialogue: 0,0:02:41.03,0:02:42.02,Default,,0,0,0,,SEE?
+Dialogue: 0,0:02:42.02,0:02:43.04,Default,,0,0,0,,THAT'S WHY I\NDIDN'T ASK FIRST.
+Dialogue: 0,0:02:48.03,0:02:50.02,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:02:54.03,0:02:56.03,Default,,0,0,0,,HEY!
+Dialogue: 0,0:03:01.04,0:03:05.02,Default,,0,0,0,,BEN, MY WHOLE LIFE IS\NON THAT HARD DRIVE!
+Dialogue: 0,0:03:05.03,0:03:06.02,Default,,0,0,0,,UGH.
+Dialogue: 0,0:03:06.02,0:03:08.03,Default,,0,0,0,,JUST ONE MINUTE!
+Dialogue: 0,0:03:08.04,0:03:11.03,Default,,0,0,0,,BEN, YOU NEED TO BE A\NLITTLE MORE RESPONSIBLE.
+Dialogue: 0,0:03:11.03,0:03:13.03,Default,,0,0,0,,LOOK WHAT HAPPENED\NIN THE PARK.
+Dialogue: 0,0:03:15.03,0:03:17.02,Default,,0,0,0,,OH, MAN.
+Dialogue: 0,0:03:18.02,0:03:20.04,Default,,0,0,0,,HEY, I'VE GOT AN IDEA.
+Dialogue: 0,0:03:20.04,0:03:24.04,Default,,0,0,0,,LET'S ALL GO OUT AND DO\NSOMETHING AS A FAMILY.
+Dialogue: 0,0:03:24.04,0:03:26.02,Default,,0,0,0,,YOU CAN EVEN\NPICK THIS TIME, GWEN --
+Dialogue: 0,0:03:26.03,0:03:27.05,Default,,0,0,0,,ANYTHING YOU WANT.
+Dialogue: 0,0:03:28.01,0:03:29.03,Default,,0,0,0,,ANYTHING?
+Dialogue: 0,0:03:32.03,0:03:35.02,Default,,0,0,0,,[ SIGHS ]\NTHAT WAS AMAZING.
+Dialogue: 0,0:03:35.02,0:03:38.03,Default,,0,0,0,,I LOVE LISTENING TO MODERN\NPOETRY, DON'T YOU, BEN?
+Dialogue: 0,0:03:38.03,0:03:42.02,Default,,0,0,0,,TWO WORDS --\NBOR-ING!
+Dialogue: 0,0:03:48.04,0:03:50.03,Default,,0,0,0,,"TOUGH ENOUGH TO\NBE THE CHAMPION?
+Dialogue: 0,0:03:50.03,0:03:54.02,Default,,0,0,0,,PROVE IT IN THE RING AND\NWIN THE $10,000 GRAND PRIZE."
+Dialogue: 0,0:03:54.03,0:03:56.03,Default,,0,0,0,,HELLO, NEW COMPUTER.
+Dialogue: 0,0:03:59.04,0:04:01.02,Default,,0,0,0,,[ YAWNS ]
+Dialogue: 0,0:04:01.02,0:04:02.04,Default,,0,0,0,,WELL, IT'S GETTING LATE.
+Dialogue: 0,0:04:02.04,0:04:04.04,Default,,0,0,0,,WE'D BETTER GET BACK\NAND GET TO BED.
+Dialogue: 0,0:04:05.02,0:04:05.05,Default,,0,0,0,,REALLY?
+Dialogue: 0,0:04:06.02,0:04:07.04,Default,,0,0,0,,THEY HAVE A GREAT\NOLD SAWMILL HERE.
+Dialogue: 0,0:04:07.04,0:04:09.03,Default,,0,0,0,,I WAS HOPING WE\NCOULD CHECK IT OUT.
+Dialogue: 0,0:04:09.03,0:04:11.04,Default,,0,0,0,,NO, GOT TO GO.
+Dialogue: 0,0:04:23.03,0:04:25.03,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:04:32.03,0:04:34.02,Default,,0,0,0,,[ DINGS ]
+Dialogue: 0,0:04:34.04,0:04:39.02,Default,,0,0,0,,NONE OF YOU WEAKLINGS CAN\NBUDGE THE IMMOVABLE OBJECT!
+Dialogue: 0,0:04:39.02,0:04:40.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:04:40.03,0:04:42.04,Default,,0,0,0,,WE'LL SEE ABOUT THAT.
+Dialogue: 0,0:04:46.02,0:04:47.04,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:04:49.04,0:04:52.03,Default,,0,0,0,,WHO ARE YOU\NSUPPOSED TO BE?
+Dialogue: 0,0:04:52.03,0:04:55.03,Default,,0,0,0,,THEY CALL\NME FOUR ARMS.
+Dialogue: 0,0:04:58.03,0:05:00.03,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:05:07.02,0:05:10.03,Default,,0,0,0,,1...2...3!
+Dialogue: 0,0:05:10.03,0:05:12.04,Default,,0,0,0,,THE WINNER --\NFOUR ARM GUY!
+Dialogue: 0,0:05:12.04,0:05:16.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:05:19.03,0:05:21.04,Default,,0,0,0,,SO, WHERE'S MY\NPRIZE MONEY?
+Dialogue: 0,0:05:21.04,0:05:23.02,Default,,0,0,0,,PRIZE MONEY?
+Dialogue: 0,0:05:23.02,0:05:25.02,Default,,0,0,0,,THIS IS AN ELIMINATION\NCOMPETITION.
+Dialogue: 0,0:05:25.02,0:05:28.03,Default,,0,0,0,,YOU HAVE TO BEAT EVERYBODY TO\NWIN -- 10, MAYBE 15 MATCHES.
+Dialogue: 0,0:05:28.03,0:05:31.02,Default,,0,0,0,,THAT'LL TAKE ALL NIGHT.
+Dialogue: 0,0:05:31.02,0:05:33.04,Default,,0,0,0,,IT'S ALREADY\NPAST MY BEDTIME.
+Dialogue: 0,0:05:33.04,0:05:34.05,Default,,0,0,0,,TALK TO MR. GRADY.
+Dialogue: 0,0:05:35.01,0:05:36.03,Default,,0,0,0,,IT'S HIS SHOW.
+Dialogue: 0,0:05:38.04,0:05:39.03,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:05:39.04,0:05:43.02,Default,,0,0,0,,UH-OH.
+Dialogue: 0,0:05:43.02,0:05:45.03,Default,,0,0,0,,WAIT! I WANT\NTO TALK TO YOU!
+Dialogue: 0,0:05:56.04,0:06:01.03,Default,,0,0,0,,HEY, KID, YOU SEEN A BIG, RED\NGUY, FOUR ARMS, FOUR EYES?
+Dialogue: 0,0:06:01.03,0:06:06.02,Default,,0,0,0,,YEAH, UH, HE LEFT FOR A WHILE,\NBUT HE'LL BE BACK.
+Dialogue: 0,0:06:06.03,0:06:10.02,Default,,0,0,0,,IN FACT,\NI'M HIS MANAGER.
+Dialogue: 0,0:06:10.02,0:06:11.03,Default,,0,0,0,,[ CHUCKLES ]
+Dialogue: 0,0:06:11.03,0:06:12.04,Default,,0,0,0,,DIRTY BUSINESS,\NAIN'T IT?
+Dialogue: 0,0:06:12.04,0:06:15.03,Default,,0,0,0,,H.E. GRADY,\NEVENT PROMOTER.
+Dialogue: 0,0:06:17.03,0:06:20.02,Default,,0,0,0,,MAN, YOUR WRESTLER HAS GOT\N"HEADLINER" WRITTEN ALL OVER
+Dialogue: 0,0:06:20.02,0:06:21.02,Default,,0,0,0,,HIM.
+Dialogue: 0,0:06:21.02,0:06:23.03,Default,,0,0,0,,WHERE DID YOU\NFIND THAT GUY?
+Dialogue: 0,0:06:23.03,0:06:26.04,Default,,0,0,0,,UH, HE JUST KIND OF CAME\NOUT OF NOWHERE ONE NIGHT.
+Dialogue: 0,0:06:26.04,0:06:28.01,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:06:28.02,0:06:29.04,Default,,0,0,0,,[ DINGS ]
+Dialogue: 0,0:06:34.04,0:06:37.04,Default,,0,0,0,,[ ROARING ]
+Dialogue: 0,0:06:41.02,0:06:42.04,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:06:47.04,0:06:49.04,Default,,0,0,0,,[ ROARING ]
+Dialogue: 0,0:06:56.02,0:06:58.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:07:09.02,0:07:10.04,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:07:12.03,0:07:14.02,Default,,0,0,0,,WINNERS FOR THIS ROUND --
+Dialogue: 0,0:07:14.02,0:07:17.04,Default,,0,0,0,,GATERBOY AND PORCUPINE!
+Dialogue: 0,0:07:17.04,0:07:19.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:07:19.02,0:07:21.01,Default,,0,0,0,,BRING 'EM ON.
+Dialogue: 0,0:07:27.03,0:07:30.02,Default,,0,0,0,,LET'S GET IT ON!
+Dialogue: 0,0:07:30.02,0:07:32.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:07:51.04,0:07:55.03,Default,,0,0,0,,1...2...3.
+Dialogue: 0,0:07:55.03,0:07:58.03,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:08:08.04,0:08:11.03,Default,,0,0,0,,THIS IS PRETTY SWEET!
+Dialogue: 0,0:08:11.04,0:08:12.04,Default,,0,0,0,,[ Chuckling ] YEAH.
+Dialogue: 0,0:08:12.04,0:08:15.04,Default,,0,0,0,,I COULD GET USED TO BEING\NA WRESTLING SUPERSTAR.
+Dialogue: 0,0:08:15.04,0:08:17.03,Default,,0,0,0,,[ DOOR OPENS ]
+Dialogue: 0,0:08:20.04,0:08:22.03,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:08:22.04,0:08:24.05,Default,,0,0,0,,WHERE'S FOUR ARMS?
+Dialogue: 0,0:08:25.01,0:08:27.03,Default,,0,0,0,,SORRY, HE'S NOT GIVING\NAUTOGRAPHS RIGHT NOW.
+Dialogue: 0,0:08:27.04,0:08:31.03,Default,,0,0,0,,MAYBE IF YOU'RE GOOD LITTLE\NMUTANT WRESTLERS AND GO AWAY,
+Dialogue: 0,0:08:31.03,0:08:32.04,Default,,0,0,0,,I'LL SEE WHAT I CAN DO.
+Dialogue: 0,0:08:32.04,0:08:34.03,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:08:34.03,0:08:40.02,Default,,0,0,0,,YOU KNOW, KID, YOU GOT\NA BIG MOUTH, BUT SO DO I.
+Dialogue: 0,0:08:40.03,0:08:42.02,Default,,0,0,0,,[ ROARS ]
+Dialogue: 0,0:08:51.01,0:08:52.02,Default,,0,0,0,,WHAT ARE YOU DOING?!
+Dialogue: 0,0:08:52.02,0:08:53.03,Default,,0,0,0,,HE'S JUST A KID!
+Dialogue: 0,0:08:53.04,0:09:00.02,Default,,0,0,0,,YEAH, A KID WHO MANAGES\NTHE GUY THAT KICKED YOUR BUTT.
+Dialogue: 0,0:09:00.02,0:09:05.02,Default,,0,0,0,,WE SCARE HIM OFF, MAYBE\NTHE BIG GUY TAKES A DIVE.
+Dialogue: 0,0:09:09.04,0:09:15.02,Default,,0,0,0,,[ SNARLS ]
+Dialogue: 0,0:09:15.02,0:09:18.01,Default,,0,0,0,,[ PANTING ]
+Dialogue: 0,0:09:18.02,0:09:20.02,Default,,0,0,0,,UGH!
+Dialogue: 0,0:09:20.02,0:09:22.02,Default,,0,0,0,,[ GASPS ]
+Dialogue: 0,0:09:29.02,0:09:30.04,Default,,0,0,0,,[ SNARLS ]
+Dialogue: 0,0:09:32.02,0:09:33.04,Default,,0,0,0,,[ PANTING ]
+Dialogue: 0,0:09:40.03,0:09:42.02,Default,,0,0,0,,WELL, LOOKY HERE.
+Dialogue: 0,0:09:42.02,0:09:43.04,Default,,0,0,0,,THE FREAK SHOW HAS\NCOME TO TOWN.
+Dialogue: 0,0:09:43.04,0:09:44.03,Default,,0,0,0,,[ DOOR CLOSES ]
+Dialogue: 0,0:09:44.03,0:09:45.04,Default,,0,0,0,,WHAT DO {\i1}YOU{\i0}{\i1}WANT?{\i0}
+Dialogue: 0,0:09:45.04,0:09:49.03,Default,,0,0,0,,MR. BECK WANTS TO MAKE SURE\NYOU UNDERSTAND WHAT HAPPENS
+Dialogue: 0,0:09:49.03,0:09:51.03,Default,,0,0,0,,IF YOU DON'T WIN.
+Dialogue: 0,0:09:51.04,0:09:53.03,Default,,0,0,0,,THAT PRIZE MONEY IS\NAS GOOD AS OURS.
+Dialogue: 0,0:09:53.03,0:09:54.03,Default,,0,0,0,,DON'T WORRY.
+Dialogue: 0,0:09:54.03,0:09:57.01,Default,,0,0,0,,OH, I'M NOT WORRIED,
+Dialogue: 0,0:09:57.02,0:10:01.03,Default,,0,0,0,,BUT {\i1}YOU{\i0}{\i1}SHOULD BE IF YOU{\i0}\NDISAPPOINT MR. BECK.
+Dialogue: 0,0:10:01.03,0:10:06.05,Default,,0,0,0,,LADIES AND GENTLEMEN, THIS\NCHAMPIONSHIP MATCH IS SCHEDULED
+Dialogue: 0,0:10:06.04,0:10:09.03,Default,,0,0,0,,FOR ONE FALL,\NWINNER TAKE ALL,
+Dialogue: 0,0:10:09.04,0:10:13.03,Default,,0,0,0,,FOR THE\N$10,000 GRAND PRIZE!
+Dialogue: 0,0:10:13.03,0:10:17.02,Default,,0,0,0,,ENTERING THE RING --\NGATERBOY!
+Dialogue: 0,0:10:18.02,0:10:21.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:10:26.02,0:10:27.04,Default,,0,0,0,,[ ROARS ]
+Dialogue: 0,0:10:30.04,0:10:35.04,Default,,0,0,0,,AND HIS OPPONENT --\NTHE ONE, THE ONLY FOUR ARMS!
+Dialogue: 0,0:10:35.04,0:10:38.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:10:38.04,0:10:42.02,Default,,0,0,0,,YOU'RE A REAL TOUGH GUY WHEN\NYOU'RE CHASING AFTER KIDS.
+Dialogue: 0,0:10:42.02,0:10:45.01,Default,,0,0,0,,LET'S SEE HOW YOU\NDO AGAINST {\i1}ME.{\i0}
+Dialogue: 0,0:10:45.02,0:10:46.02,Default,,0,0,0,,[ GROWLS ]
+Dialogue: 0,0:10:46.02,0:10:50.02,Default,,0,0,0,,I'M GONNA DROP YOU\NLIKE A BAG OF DIRT.
+Dialogue: 0,0:10:50.02,0:10:53.04,Default,,0,0,0,,GO TO YOUR CORNERS AND COME\NOUT FIGHTING AT THE BELL.
+Dialogue: 0,0:10:53.04,0:10:54.04,Default,,0,0,0,,[ CROWD BOOING ]
+Dialogue: 0,0:10:54.04,0:10:58.03,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:10:58.03,0:11:00.03,Default,,0,0,0,,[ BELL DINGS ]
+Dialogue: 0,0:11:03.04,0:11:05.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:11:05.03,0:11:07.04,Default,,0,0,0,,LOSING IS NOT AN OPTION.
+Dialogue: 0,0:11:07.03,0:11:09.03,Default,,0,0,0,,I'VE GOT TOO MUCH\NRIDING ON THIS.
+Dialogue: 0,0:11:26.02,0:11:28.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:11:28.02,0:11:29.02,Default,,0,0,0,,[ AIR WHISTLES ]
+Dialogue: 0,0:11:29.02,0:11:30.02,Default,,0,0,0,,OW!
+Dialogue: 0,0:11:30.02,0:11:32.01,Default,,0,0,0,,HEY, TWO AGAINST ONE!
+Dialogue: 0,0:11:32.02,0:11:34.03,Default,,0,0,0,,THAT'S NOT FAIR!
+Dialogue: 0,0:11:34.03,0:11:37.03,Default,,0,0,0,,OH, LIKE SOMEBODY HAVING\NFOUR ARMS INSTEAD OF TWO?!
+Dialogue: 0,0:11:37.03,0:11:40.03,Default,,0,0,0,,YOU GONNA WRESTLE\NOR FLAP YOUR GUMS?
+Dialogue: 0,0:11:40.03,0:11:42.04,Default,,0,0,0,,[ LAUGHTER ]
+Dialogue: 0,0:11:43.01,0:11:44.04,Default,,0,0,0,,[ DISTORTED CHEERING ]
+Dialogue: 0,0:11:56.02,0:11:57.04,Default,,0,0,0,,[ LAUGHS ]
+Dialogue: 0,0:11:57.04,0:12:00.03,Default,,0,0,0,,DON'T YOU JUST\NLOVE SHOW BUSINESS?
+Dialogue: 0,0:12:06.04,0:12:08.03,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:12:08.04,0:12:11.03,Default,,0,0,0,,1...2...
+Dialogue: 0,0:12:11.03,0:12:13.03,Default,,0,0,0,,OH, MAN.
+Dialogue: 0,0:12:15.04,0:12:17.03,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:12:17.03,0:12:18.02,Default,,0,0,0,,UGH.
+Dialogue: 0,0:12:18.03,0:12:20.03,Default,,0,0,0,,NO! NO PIN!
+Dialogue: 0,0:12:20.02,0:12:22.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:12:36.03,0:12:39.04,Default,,0,0,0,,1...2...3.
+Dialogue: 0,0:12:43.02,0:12:46.04,Default,,0,0,0,,THE WINNER AND CHAMPION!
+Dialogue: 0,0:12:46.04,0:12:50.02,Default,,0,0,0,,[ CROWD CHEERING ]
+Dialogue: 0,0:12:50.02,0:12:52.01,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:12:52.02,0:12:53.02,Default,,0,0,0,,GOT TO GO.
+Dialogue: 0,0:12:53.02,0:12:56.02,Default,,0,0,0,,GIVE MY CHECK\NTO MY MANAGER.
+Dialogue: 0,0:12:58.01,0:12:59.02,Default,,0,0,0,,GOOD SHOW, KID.
+Dialogue: 0,0:12:59.03,0:13:00.04,Default,,0,0,0,,KIND OF WISH YOUR\NBOY WOULD HAVE
+Dialogue: 0,0:13:00.04,0:13:02.04,Default,,0,0,0,,STUCK AROUND TO\NTAKE SOME BOWS, THOUGH.
+Dialogue: 0,0:13:02.04,0:13:06.03,Default,,0,0,0,,YEAH, WELL, HE'S SHY\NABOUT THAT KIND OF STUFF.
+Dialogue: 0,0:13:07.04,0:13:09.03,Default,,0,0,0,,YES!
+Dialogue: 0,0:13:09.03,0:13:13.02,Default,,0,0,0,,WELL, AFTER I BUY DOOFUS COUSIN\NNUMBER ONE HER NEW LAPTOP,
+Dialogue: 0,0:13:13.02,0:13:16.03,Default,,0,0,0,,I SHOULD STILL HAVE SOME EXTRA\NGREEN LEFT OVER FOR ME.
+Dialogue: 0,0:13:16.03,0:13:19.01,Default,,0,0,0,,WHAT ARE WE GOING TO DO?
+Dialogue: 0,0:13:23.02,0:13:26.04,Default,,0,0,0,,YEAH, SO, YOU'RE\NFREAKS {\i1}AND{\i0}{\i1}LOSERS.{\i0}
+Dialogue: 0,0:13:26.04,0:13:28.04,Default,,0,0,0,,[ Sarcastically ]\NBOY, THAT'S A NICE COMBINATION.
+Dialogue: 0,0:13:29.02,0:13:30.04,Default,,0,0,0,,GIVE US ANOTHER CHANCE.
+Dialogue: 0,0:13:30.04,0:13:32.02,Default,,0,0,0,,WE'LL GET YOUR MONEY.
+Dialogue: 0,0:13:32.02,0:13:33.04,Default,,0,0,0,,JUST DON'T HURT OUR MAMA.
+Dialogue: 0,0:13:33.04,0:13:35.02,Default,,0,0,0,,"HURT OUR MAMA"?
+Dialogue: 0,0:13:35.02,0:13:37.04,Default,,0,0,0,,YOU KNEW IT WOULD\NHAPPEN IF YOU DIDN'T WIN.
+Dialogue: 0,0:13:37.04,0:13:41.02,Default,,0,0,0,,THE BOSS IS GONNA TURN\NHER INTO AN END TABLE.
+Dialogue: 0,0:13:48.02,0:13:49.02,Default,,0,0,0,,WHAT DO {\i1}YOU{\i0}{\i1}WANT?{\i0}
+Dialogue: 0,0:13:49.02,0:13:50.04,Default,,0,0,0,,WHAT WAS {\i1}THAT{\i0}{\i1}ALL ABOUT?{\i0}
+Dialogue: 0,0:13:50.04,0:13:54.04,Default,,0,0,0,,WE GOT MIXED UP WITH SOME\NGANGSTERS AND OWE THEM MONEY,
+Dialogue: 0,0:13:54.04,0:13:57.02,Default,,0,0,0,,OR THEY'LL KICK US\NOFF OUR FARM.
+Dialogue: 0,0:13:57.02,0:13:59.02,Default,,0,0,0,,THEY'RE HOLDING OUR\NMAMA AS COLLATERAL.
+Dialogue: 0,0:13:59.02,0:14:02.02,Default,,0,0,0,,BUT SINCE WE\NLOST THE PRIZE MONEY,
+Dialogue: 0,0:14:02.02,0:14:04.01,Default,,0,0,0,,WHO KNOWS WHAT'S\NGONNA HAPPEN?
+Dialogue: 0,0:14:04.02,0:14:05.02,Default,,0,0,0,,YOU GOT A BIG MOUTH!
+Dialogue: 0,0:14:05.02,0:14:06.02,Default,,0,0,0,,YOU KNOW THAT?!
+Dialogue: 0,0:14:06.02,0:14:07.04,Default,,0,0,0,,UH, MAYBE {\i1}I{\i0}{\i1}CAN HELP.{\i0}
+Dialogue: 0,0:14:07.04,0:14:10.03,Default,,0,0,0,,I MEAN, MAYBE {\i1}FOUR ARMS{\i0}\NAND I CAN HELP.
+Dialogue: 0,0:14:10.03,0:14:12.02,Default,,0,0,0,,WE DON'T EVEN KNOW\NWHERE THEY'RE HOLDING HER.
+Dialogue: 0,0:14:12.02,0:14:14.02,Default,,0,0,0,,SHE COULD BE ANYWHERE.
+Dialogue: 0,0:14:19.02,0:14:21.03,Default,,0,0,0,,HE SAID HE'D TURN\NHER INTO AN END TABLE?
+Dialogue: 0,0:14:21.04,0:14:24.03,Default,,0,0,0,,ISN'T THERE SOME KIND OF\NOLD LUMBERMILL AROUND HERE?
+Dialogue: 0,0:14:30.02,0:14:32.02,Default,,0,0,0,,SO, WHERE'S THAT\NFOUR ARMS GUY?
+Dialogue: 0,0:14:32.02,0:14:33.02,Default,,0,0,0,,HE'LL BE HERE.
+Dialogue: 0,0:14:33.02,0:14:36.02,Default,,0,0,0,,HE LIKES TO MAKE\NA GRAND ENTRANCE.
+Dialogue: 0,0:14:36.02,0:14:37.04,Default,,0,0,0,,I hope.
+Dialogue: 0,0:14:41.03,0:14:43.03,Default,,0,0,0,,[ AIR WHISTLING ]
+Dialogue: 0,0:14:52.02,0:14:54.03,Default,,0,0,0,,LOOKING FOR SOMEONE?
+Dialogue: 0,0:14:54.03,0:14:57.03,Default,,0,0,0,,WHAT A DISAPPOINTMENT\NYOU BOYS TURNED OUT TO BE.
+Dialogue: 0,0:14:57.03,0:15:00.03,Default,,0,0,0,,I REALLY THOUGHT YOU WERE\NGONNA GET ME THAT MONEY.
+Dialogue: 0,0:15:00.03,0:15:02.03,Default,,0,0,0,,THEY DID.
+Dialogue: 0,0:15:02.03,0:15:05.02,Default,,0,0,0,,HERE.
+Dialogue: 0,0:15:05.03,0:15:06.04,Default,,0,0,0,,NOW LET HER GO.
+Dialogue: 0,0:15:06.04,0:15:10.02,Default,,0,0,0,,WELL, ISN'T THIS\NA PLEASANT SURPRISE.
+Dialogue: 0,0:15:10.02,0:15:13.03,Default,,0,0,0,,AND I HAVE ONE OF MY OWN.
+Dialogue: 0,0:15:17.04,0:15:19.02,Default,,0,0,0,,THERE'S MAMA!
+Dialogue: 0,0:15:19.02,0:15:20.04,Default,,0,0,0,,THAT'S YOUR MOM?
+Dialogue: 0,0:15:20.04,0:15:23.03,Default,,0,0,0,,FOLKS SAY WE TAKE\NAFTER OUR PA.
+Dialogue: 0,0:15:23.03,0:15:25.03,Default,,0,0,0,,WHAT DID I TELL YOU BOYS ABOUT\NGETTING MESSED UP WITH THE
+Dialogue: 0,0:15:25.03,0:15:26.03,Default,,0,0,0,,WRONG FOLKS?
+Dialogue: 0,0:15:26.03,0:15:28.01,Default,,0,0,0,,Both:\NYES, MAMA.
+Dialogue: 0,0:15:28.02,0:15:30.03,Default,,0,0,0,,[ Chuckling ]\NYOU DIDN'T THINK\NI WAS REALLY GONNA LET
+Dialogue: 0,0:15:30.03,0:15:32.03,Default,,0,0,0,,ALL THESE WITNESSES\NLIVE, DO YOU?
+Dialogue: 0,0:15:45.01,0:15:46.04,Default,,0,0,0,,FINISH THEM OFF.
+Dialogue: 0,0:15:55.03,0:15:57.03,Default,,0,0,0,,[ GAGGING ]
+Dialogue: 0,0:16:07.01,0:16:09.01,Default,,0,0,0,,[ CLANK ]
+Dialogue: 0,0:16:17.03,0:16:19.02,Default,,0,0,0,,UGH!
+Dialogue: 0,0:16:22.03,0:16:24.02,Default,,0,0,0,,UGH!
+Dialogue: 0,0:16:29.02,0:16:32.04,Default,,0,0,0,,[ BEEPING ]
+Dialogue: 0,0:16:33.02,0:16:35.04,Default,,0,0,0,,TIME TO CALL IN THE CHAMP.
+Dialogue: 0,0:16:39.02,0:16:40.02,Default,,0,0,0,,WHO ARE YOU?
+Dialogue: 0,0:16:40.03,0:16:42.02,Default,,0,0,0,,WHERE'S FOUR ARMS?!
+Dialogue: 0,0:16:42.02,0:16:44.04,Default,,0,0,0,,WHO NEEDS FOUR ARMS...
+Dialogue: 0,0:16:48.03,0:16:50.02,Default,,0,0,0,,WHEN YOU CAN\NHAVE EIGHT OF THEM?
+Dialogue: 0,0:16:58.04,0:17:00.04,Default,,0,0,0,,[ CLANKING ]
+Dialogue: 0,0:17:10.04,0:17:12.03,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:17:17.02,0:17:19.02,Default,,0,0,0,,ALL HANDS ON DECK.
+Dialogue: 0,0:17:22.03,0:17:25.03,Default,,0,0,0,,HURRY!
+Dialogue: 0,0:17:25.03,0:17:27.03,Default,,0,0,0,,[ GRUNTING ]
+Dialogue: 0,0:17:34.02,0:17:36.02,Default,,0,0,0,,[ GROWLING ]
+Dialogue: 0,0:17:45.03,0:17:47.02,Default,,0,0,0,,[ SNARLS ]
+Dialogue: 0,0:17:47.03,0:17:49.03,Default,,0,0,0,,[ ROARS ]
+Dialogue: 0,0:17:59.04,0:18:00.04,Default,,0,0,0,,AW!
+Dialogue: 0,0:18:01.02,0:18:04.03,Default,,0,0,0,,SO HARD TO FIND\NDECENT THUGS THESE DAYS.
+Dialogue: 0,0:18:04.03,0:18:08.03,Default,,0,0,0,,GUESS I'LL HAVE TO CLOSE DOWN\NTHIS FREAK SHOW MYSELF.
+Dialogue: 0,0:18:08.03,0:18:10.03,Default,,0,0,0,,NOT IF {\i1}WE{\i0}{\i1}CAN HELP IT.{\i0}
+Dialogue: 0,0:18:19.03,0:18:21.03,Default,,0,0,0,,UGH!
+Dialogue: 0,0:18:21.03,0:18:24.02,Default,,0,0,0,,UGH.
+Dialogue: 0,0:18:24.03,0:18:25.04,Default,,0,0,0,,UGH!
+Dialogue: 0,0:18:25.03,0:18:26.04,Default,,0,0,0,,HE'S TOO BIG.
+Dialogue: 0,0:18:26.04,0:18:28.03,Default,,0,0,0,,Ditto #2:\NTHINK LIKE A WRESTLER.
+Dialogue: 0,0:18:28.04,0:18:30.04,Default,,0,0,0,,WE NEED TO USE HIS\NSIZE {\i1}AGAINST{\i0}{\i1}HIM.{\i0}
+Dialogue: 0,0:18:30.04,0:18:32.04,Default,,0,0,0,,Both:\NTAG TEAM TIMES 8!
+Dialogue: 0,0:18:48.02,0:18:49.04,Default,,0,0,0,,Ditto:\NPBHT!
+Dialogue: 0,0:18:54.04,0:18:56.03,Default,,0,0,0,,NOW!
+Dialogue: 0,0:19:00.03,0:19:02.03,Default,,0,0,0,,[ GASPS ]
+Dialogue: 0,0:19:14.04,0:19:16.05,Default,,0,0,0,,AAH!
+Dialogue: 0,0:19:17.02,0:19:18.04,Default,,0,0,0,,UGH!
+Dialogue: 0,0:19:23.04,0:19:27.03,Default,,0,0,0,,Ditto:\NOH, YEAH, ANOTHER ONE\NBITES THE SAWDUST.
+Dialogue: 0,0:19:39.03,0:19:41.02,Default,,0,0,0,,FROM THE TOP ROPE.
+Dialogue: 0,0:19:43.03,0:19:45.02,Default,,0,0,0,,UGH!
+Dialogue: 0,0:19:46.04,0:19:49.04,Default,,0,0,0,,Ditto:\NTHE WINNERS AND STILL CHAMPIONS!
+Dialogue: 0,0:19:49.04,0:19:51.01,Default,,0,0,0,,WHERE'S BEN?
+Dialogue: 0,0:19:51.02,0:19:53.02,Default,,0,0,0,,THAT KID IS NEVER\NAROUND WHEN YOU NEED HIM.
+Dialogue: 0,0:19:53.02,0:19:55.03,Default,,0,0,0,,[ INDISTINCT CONVERSATION\NON POLICE RADIO ]
+Dialogue: 0,0:19:55.03,0:19:59.03,Default,,0,0,0,,[ SIREN WAILING ]
+Dialogue: 0,0:19:59.03,0:20:01.03,Default,,0,0,0,,YOUR WRESTLERS\NARE AMAZING.
+Dialogue: 0,0:20:01.03,0:20:03.02,Default,,0,0,0,,HOW MANY GUYS\NDO YOU MANAGE?
+Dialogue: 0,0:20:03.02,0:20:04.04,Default,,0,0,0,,UM, 10...
+Dialogue: 0,0:20:05.01,0:20:07.02,Default,,0,0,0,,AND COUNTING.
+Dialogue: 0,0:20:07.02,0:20:09.02,Default,,0,0,0,,WE'RE SORRY, MA.
+Dialogue: 0,0:20:09.03,0:20:12.02,Default,,0,0,0,,WE NEVER SHOULD HAVE GOTTEN\NINVOLVED WITH THOSE GUYS.
+Dialogue: 0,0:20:12.02,0:20:14.03,Default,,0,0,0,,WE THOUGHT WE WERE\NDOING THE RIGHT THING.
+Dialogue: 0,0:20:14.03,0:20:17.02,Default,,0,0,0,,AND NOW WE STILL DON'T HAVE\NENOUGH TO SAVE OUR FARM.
+Dialogue: 0,0:20:17.02,0:20:19.02,Default,,0,0,0,,WE'RE STILL\N$10,000 SHORT.
+Dialogue: 0,0:20:19.03,0:20:21.04,Default,,0,0,0,,WELL, AT LEAST YOU\NBOYS FESSED UP AND TOOK
+Dialogue: 0,0:20:21.04,0:20:24.03,Default,,0,0,0,,RESPONSIBILITY\NFOR YOUR ACTIONS.
+Dialogue: 0,0:20:26.04,0:20:28.03,Default,,0,0,0,,HERE.
+Dialogue: 0,0:20:29.04,0:20:31.02,Default,,0,0,0,,THE PRIZE MONEY?
+Dialogue: 0,0:20:31.02,0:20:32.02,Default,,0,0,0,,WE CAN'T TAKE THIS.
+Dialogue: 0,0:20:32.03,0:20:35.03,Default,,0,0,0,,FOUR ARMS WON\NIT FAIR AND SQUARE.
+Dialogue: 0,0:20:35.03,0:20:38.02,Default,,0,0,0,,TRUST ME, YOU NEED\NIT MORE THAN HE DOES.
+Dialogue: 0,0:20:38.02,0:20:40.01,Default,,0,0,0,,I DON'T KNOW\NWHAT TO SAY.
+Dialogue: 0,0:20:40.02,0:20:42.04,Default,,0,0,0,,NOBODY'S EVER BEEN\NTHIS NICE TO US.
+Dialogue: 0,0:20:42.04,0:20:43.05,Default,,0,0,0,,AW, THANKS.
+Dialogue: 0,0:20:44.02,0:20:45.04,Default,,0,0,0,,OUCH!
+Dialogue: 0,0:20:45.03,0:20:48.04,Default,,0,0,0,,I HAD TO MAKE FRIENDS\NWITH A PORCUPINE.
+Dialogue: 0,0:20:56.03,0:20:57.03,Default,,0,0,0,,MORNING, BEN.
+Dialogue: 0,0:20:57.03,0:20:58.03,Default,,0,0,0,,YOU'RE UP EARLY.
+Dialogue: 0,0:20:58.04,0:21:01.03,Default,,0,0,0,,NOT EXACTLY.
+Dialogue: 0,0:21:01.03,0:21:04.04,Default,,0,0,0,,I HAVE A\NCONFESSION TO MAKE.
+Dialogue: 0,0:21:04.04,0:21:06.03,Default,,0,0,0,,[ INHALES DEEPLY ]
+Dialogue: 0,0:21:06.03,0:21:08.02,Default,,0,0,0,,I BROKE GWEN'S LAPTOP WHEN\NI WAS PLAYING WITH IT,
+Dialogue: 0,0:21:08.02,0:21:09.03,Default,,0,0,0,,EVEN THOUGH\NYOU SAID NOT TO,
+Dialogue: 0,0:21:09.03,0:21:10.03,Default,,0,0,0,,SO I HAD TO FIGURE OUT A WAY\NHOW TO GET MONEY TO REPLACE IT,
+Dialogue: 0,0:21:10.03,0:21:11.03,Default,,0,0,0,,SO I WRESTLED A\NBUNCH OF BAD GUYS,
+Dialogue: 0,0:21:11.04,0:21:12.05,Default,,0,0,0,,BUT THE BAD GUYS DIDN'T\NTURN OUT TO BE BAD GUYS,
+Dialogue: 0,0:21:13.02,0:21:14.02,Default,,0,0,0,,SO I GAVE THEM\NTHE PRIZE MONEY,
+Dialogue: 0,0:21:14.02,0:21:16.03,Default,,0,0,0,,SO I CAN'T REPLACE YOUR LAPTOP,\NAND I'M SO SORRY.
+Dialogue: 0,0:21:16.03,0:21:20.04,Default,,0,0,0,,SO, YOU THINK YOU\NBROKE MY COMPUTER?
+Dialogue: 0,0:21:20.04,0:21:22.02,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:21:22.03,0:21:26.02,Default,,0,0,0,,BUT I'M REALLY SORRY, AND I'LL\NMAKE IT UP TO YOU SOMEHOW.
+Dialogue: 0,0:21:26.02,0:21:28.04,Default,,0,0,0,,I KNOW, I CAN DO\NALL YOUR CHORES.
+Dialogue: 0,0:21:28.04,0:21:30.03,Default,,0,0,0,,FOR THE REST\NOF THE SUMMER?
+Dialogue: 0,0:21:30.03,0:21:31.03,Default,,0,0,0,,YEAH.
+Dialogue: 0,0:21:31.03,0:21:32.03,Default,,0,0,0,,WORD OF HONOR --
+Dialogue: 0,0:21:32.03,0:21:34.02,Default,,0,0,0,,NO TAKEBACKS.
+Dialogue: 0,0:21:40.03,0:21:42.04,Default,,0,0,0,,HEY, WHAT'S THAT\NNEW DOOHICKEY, GWEN?
+Dialogue: 0,0:21:42.04,0:21:44.02,Default,,0,0,0,,OH, THIS?
+Dialogue: 0,0:21:44.02,0:21:45.04,Default,,0,0,0,,IT'S A\NFINGERPRINT SCANNER.
+Dialogue: 0,0:21:45.04,0:21:48.04,Default,,0,0,0,,THAT WAY, ONLY {\i1}I{\i0}\NCAN START MY COMPUTER.
+Dialogue: 0,0:21:50.04,0:21:52.03,Default,,0,0,0,,[ GASPS ]
+Dialogue: 0,0:21:52.03,0:21:55.02,Default,,0,0,0,,YOU MEAN...\NI DIDN'T BREAK IT?
+Dialogue: 0,0:21:55.02,0:21:59.02,Default,,0,0,0,,NOPE, BUT IT'S NICE TO KNOW\NTHAT YOU ARE SO RESPONSIBLE.
+Dialogue: 0,0:21:59.03,0:22:01.03,Default,,0,0,0,,YOU BETTER SCRUB\NTHAT PAN TWICE.
+Dialogue: 0,0:22:01.03,0:22:04.04,Default,,0,0,0,,GRANDPA'S SNAIL STEW GETS\NMAJORLY CRUSTY OVERNIGHT.
+Dialogue: 0,0:22:04.04,0:22:06.02,Default,,0,0,0,,UGH!
+Dialogue: 0,0:22:06.02,0:22:08.03,Default,,0,0,0,,AW, MAN.
